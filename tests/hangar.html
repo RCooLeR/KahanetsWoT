@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Hangar fixture</title>
+<link rel="stylesheet" href="../src/gameface/hangar.css">
+<style>
+  html { font-size: 1px; background: #303840; color: #f7f2e3; }
+  body { margin: 0; font: 16px Arial; }
+  .HangarScreen_hangarPage_test { position: absolute; inset: 70px 0 36px; }
+  .Page_carousel_test { position: absolute; inset: auto 0 36px; height: 100rem; }
+  .footer { position: absolute; inset: auto 0 0; height: 36px; z-index: 2000; }
+  .HangarScreen_vehicleInfo_test { position: absolute; top: 8px; left: 45%; height: 40px; }
+  .HangarScreen_userMissions_test { position: absolute; right: 0; width: 180px; }
+  .battle { margin: auto; width: 190px; padding: 14px; background: #a43a16; text-align: center; }
+  #result { margin: 15px; }
+</style>
+<div class="battle">Battle!</div>
+<div class="HangarScreen_hangarPage_test">
+  <div class="HangarScreen_vehicleInfo_test">Vehicle</div>
+  <div class="HangarScreen_userMissions_test"></div>
+</div>
+<div class="Page_carousel_test"></div>
+<div class="footer"></div>
+<div id="result">PENDING</div>
+<script src="../dist/locales.js"></script>
+<script src="hangar.js"></script>
+<script src="../src/gameface/hangar.js"></script>
+</html>

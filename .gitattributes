@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.wotmod binary
+*.zip binary
+*.png binary

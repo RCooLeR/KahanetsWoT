@@ -1,0 +1,2 @@
+dcaec0ff47de5006dfc5af2f88992cf028e03515170ef14b91c2d6731544be24  com.rcooler.kahanets_wot_0.2.0.wotmod
+065f50198272d93b1113ca33b059684976b4cf68909f86bce64dedb28ff017ba  KahanetsWoT_0.2.0_EU_2.4.2.2.zip

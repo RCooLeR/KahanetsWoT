@@ -1,0 +1,255 @@
+/* Gameface uses scaled rem units. Only the measured drag offsets use pixels. */
+#kahanets-wot {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 100;
+  font-family: PFDINMax, Warhelios, "Roboto Condensed", Arial, sans-serif;
+  font-size: 16rem;
+  line-height: 21rem;
+  color: #f1eada;
+  user-select: none;
+}
+#kahanets-wot.kw-warhelios,
+#kahanets-wot .kw-warhelios {
+  font-family: Warhelios, Arial, sans-serif;
+  letter-spacing: 0;
+}
+#kahanets-wot .kw-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+#kahanets-wot .kw-grow { flex-grow: 1; }
+#kahanets-wot .kw-between { justify-content: space-between; }
+#kahanets-wot .kw-widget {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 7rem 10rem 7rem 12rem;
+  background: linear-gradient(110deg, rgba(53, 44, 30, 0.98), rgba(25, 28, 30, 0.97));
+  border: 1rem solid #ab8652;
+  box-shadow: 0 3rem 10rem rgba(0, 0, 0, 0.62);
+  border-radius: 4rem;
+  pointer-events: auto;
+  cursor: pointer;
+  white-space: nowrap;
+}
+#kahanets-wot .kw-widget:hover { border-color: #ffdd94; }
+#kahanets-wot .kw-widget .kw-row { pointer-events: none; }
+#kahanets-wot .kw-widget .kw-track { pointer-events: none; }
+#kahanets-wot .kw-moving {
+  opacity: 0.9;
+  border-color: #ffe5a2;
+  cursor: move;
+}
+#kahanets-wot .kw-lamp {
+  width: 23rem;
+  height: 24rem;
+  position: relative;
+  flex-shrink: 0;
+  margin-right: 10rem;
+}
+#kahanets-wot .kw-flame {
+  position: absolute;
+  top: 3rem;
+  left: 6rem;
+  width: 12rem;
+  height: 12rem;
+  background-color: #ffbc45;
+  border-radius: 0 8rem 8rem 8rem;
+  transform: rotate(45deg);
+  box-shadow: 0 0 7rem rgba(251, 181, 66, 0.5);
+}
+#kahanets-wot .kw-bowl {
+  position: absolute;
+  top: 17rem;
+  width: 23rem;
+  height: 6rem;
+  background-color: #ef8757;
+  border-radius: 0 0 12rem 12rem;
+}
+#kahanets-wot .kw-strong {
+  margin-left: 8rem;
+  color: #ffce7a;
+  font-size: 20rem;
+  font-weight: bold;
+  line-height: 24rem;
+}
+#kahanets-wot .kw-green .kw-strong { color: #b8e4a5; }
+#kahanets-wot .kw-urgent { border-color: #f08a5b; }
+#kahanets-wot .kw-urgent .kw-strong,
+#kahanets-wot .kw-urgent .kw-label { color: #ffb084; }
+#kahanets-wot .kw-time {
+  color: #ded7c9;
+  margin-left: 11rem;
+  padding-left: 11rem;
+  border-left: 1rem solid #756c5e;
+}
+#kahanets-wot .kw-grip {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 12rem;
+  height: 19rem;
+  margin-left: 12rem;
+  cursor: move;
+}
+#kahanets-wot .kw-gripBar {
+  height: 2rem;
+  background-color: #b7ad9b;
+  margin: 1rem 0;
+}
+#kahanets-wot .kw-statusBar {
+  padding: 2rem 8rem;
+  font-size: 14rem;
+  border-radius: 1rem;
+}
+#kahanets-wot .kw-statusBar .kw-strong { font-size: 16rem; }
+#kahanets-wot .kw-scheduleCard {
+  min-width: 256rem;
+  background: linear-gradient(130deg, #343537, #181b1e);
+  padding: 12rem 16rem;
+  border: 1rem solid #79746c;
+  border-left: 3rem solid #efb75d;
+}
+#kahanets-wot .kw-cardSummary { margin-top: 9rem; }
+#kahanets-wot .kw-track {
+  background-color: #739886;
+  height: 7rem;
+  position: relative;
+  margin: 15rem 2rem 5rem;
+}
+#kahanets-wot .kw-outage,
+#kahanets-wot .kw-possible {
+  position: absolute;
+  height: 7rem;
+  top: 0;
+  background-color: #e1a659;
+}
+#kahanets-wot .kw-possible { background-color: #c8bca1; }
+#kahanets-wot .kw-now {
+  position: absolute;
+  top: -4rem;
+  height: 15rem;
+  width: 2rem;
+  background-color: #ffffff;
+}
+#kahanets-wot .kw-tick { font-size: 12rem; }
+#kahanets-wot .kw-shade {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(6, 11, 16, 0.71);
+  pointer-events: auto;
+}
+#kahanets-wot .kw-box {
+  display: flex;
+  flex-direction: column;
+  width: 486rem;
+  padding: 20rem 24rem 24rem;
+  background: linear-gradient(135deg, #34363a, #202326);
+  border: 1rem solid #716d67;
+  border-radius: 5rem;
+  box-shadow: 0 15rem 50rem rgba(0, 0, 0, 0.72);
+}
+#kahanets-wot .kw-brand {
+  color: #ffca73;
+  font-size: 17rem;
+  font-weight: bold;
+}
+#kahanets-wot .kw-title {
+  margin: 12rem 0 8rem;
+  font-size: 25rem;
+  line-height: 30rem;
+  font-weight: bold;
+}
+#kahanets-wot .kw-muted,
+#kahanets-wot .kw-note {
+  font-size: 14rem;
+  line-height: 19rem;
+  color: #c9c7bd;
+}
+#kahanets-wot .kw-note { margin: 7rem 0; }
+#kahanets-wot .kw-warning { color: #ffab80; margin: 4rem 5rem; }
+#kahanets-wot .kw-success { color: #bfe2a1; margin-top: 10rem; }
+#kahanets-wot .kw-button {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36rem;
+  padding: 6rem 13rem;
+  font-size: 15rem;
+  line-height: 19rem;
+  border: 1rem solid #656562;
+  border-radius: 3rem;
+  color: #f1eada;
+  background: linear-gradient(#3a3f43, #2c3034);
+  cursor: pointer;
+  pointer-events: auto;
+}
+#kahanets-wot .kw-list {
+  margin-top: 6rem;
+  justify-content: flex-start;
+}
+#kahanets-wot .kw-pages { margin-top: 10rem; }
+#kahanets-wot .kw-pages .kw-button { font-size: 21rem; min-width: 44rem; }
+#kahanets-wot .kw-section { margin: 12rem 0; }
+#kahanets-wot .kw-actions { margin-top: 16rem; }
+#kahanets-wot .kw-choices { margin: 5rem -3rem 0; }
+#kahanets-wot .kw-choices .kw-button { margin: 0 3rem; }
+#kahanets-wot .kw-leads .kw-button { flex-basis: 0; }
+#kahanets-wot .kw-languages .kw-language { flex: 1; }
+#kahanets-wot .kw-language { text-align: center; }
+#kahanets-wot .kw-choices .kw-grow,
+#kahanets-wot .kw-section .kw-muted,
+#kahanets-wot .kw-section .kw-button {
+  min-width: 0;
+  flex-shrink: 1;
+}
+#kahanets-wot .kw-section .kw-button { text-align: center; padding: 6rem 9rem; }
+#kahanets-wot .kw-section .kw-muted { margin-right: 8rem; }
+#kahanets-wot .kw-choice { width: 67rem; padding: 7rem 2rem; }
+#kahanets-wot .kw-close {
+  border: none;
+  font-size: 24rem;
+  padding: 2rem 8rem;
+  background: none;
+  color: #ccc7be;
+}
+#kahanets-wot .kw-detail {
+  border-top: 1rem solid #565552;
+  margin: 5rem 0;
+  padding-top: 14rem;
+}
+#kahanets-wot .kw-active {
+  background: linear-gradient(#594733, #483723);
+  border-color: #edb76a;
+  color: #ffdd9d;
+}
+#kahanets-wot .kw-primary {
+  padding: 7rem 22rem;
+  border-color: #fb9048;
+  background: linear-gradient(#eb6c21, #aa3517);
+  font-weight: bold;
+}
+#kahanets-wot .kw-button:hover {
+  border-color: #ffd392;
+  color: #fff5db;
+  background-color: #534d40;
+}
+#kahanets-wot .kw-disabled {
+  opacity: 0.55;
+  cursor: default;
+}

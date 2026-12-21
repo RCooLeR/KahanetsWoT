@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <id>com.rcooler.kahanets_wot</id>
+    <version>0.2.0</version>
+    <name>Каганець</name>
+    <description>Графік відключень світла в ангарі та приватні нагадування в бою.</description>
+</root>
